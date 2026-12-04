@@ -18,5 +18,5 @@ A lightweight Python graphic equalizer plugin for the Rhythmbox music player, fe
 ### Option 1: Using the Setup Script
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/<repo-name>.git
-   cd <repo-name>
+   git clone [https://github.com/joshhnz/Simple-EQ.git](https://github.com/joshhnz/Simple-EQ.git)
+   cd Simple-EQ
