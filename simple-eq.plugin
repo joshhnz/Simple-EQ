@@ -1,0 +1,7 @@
+[Plugin]
+Module=simple-eq
+Loader=python3
+Name=Simple Graphic Equalizer
+Description=10-band GStreamer graphic equalizer with presets
+Authors=joshhnz
+Copyright=Copyright © 2026
