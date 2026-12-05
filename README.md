@@ -1,5 +1,9 @@
 # Rhythmbox Simple EQ
 
+<p align="center">
+  <img src="assets/logo.png" alt="Project Logo" width="200">
+</p>
+
 A lightweight Python graphic equalizer plugin for the Rhythmbox music player, featuring quick genre presets and bass/treble reducers.
 
 ## Features
