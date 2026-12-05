@@ -1,6 +1,6 @@
 # Rhythmbox Simple EQ
 
-<p align="center">
+<p align="left">
   <img src="assets/logo.png" alt="Project Logo" width="400">
 </p>
 
