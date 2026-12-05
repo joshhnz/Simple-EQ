@@ -20,5 +20,19 @@ A lightweight Python graphic equalizer plugin for the Rhythmbox music player, fe
    ```bash
    git clone [https://github.com/joshhnz/Simple-EQ.git](https://github.com/joshhnz/Simple-EQ.git)
    cd Simple-EQ
+
+2. Make the installer executable and run it:
+   ```bash
    chmod +x install.sh
    ./install.sh
+
+4. Restart Rhythmbox, open Tools > Plugins (or the app menu > Plugins) and enable Simple EQ.
+
+### Option 2: Manual installation
+
+1. Copy simple-eq.plugin and simple-eq.py files into your local Rhythmbox plugins directory:
+   ```bash
+   mkdir -p ~/.local/share/rhythmbox/plugins/simple-eq
+   cp simple-eq.plugin simple-eq.py ~/.local/share/rhythmbox/plugins/simple-eq/
+
+3. Restart Rhythmbox, open Tools > Plugins (or the app menu > Plugins) and enable Simple EQ.
